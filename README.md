@@ -1,4 +1,5 @@
 # Ecosort
+https://colab.research.google.com/drive/1OvLLZ_9tMCBMDTP5fW0CCWgHNOs50oOo?usp=sharing
 Классификация бытовых отходов с использованием Vision Transformer
 EcoSort AI
 Автоматическая классификация бытовых отходов на основе компьютерного зрения
